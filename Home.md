@@ -1,2 +1,7 @@
-Welcome to the Friday-Night-Funkin-CSharp wiki!
+Welcome to the Friday-Night-Funkin-CSharp wiki (silly :333333)6!
 # **FUCK**
+## stairs
+### mmmmmmmmmmmmmmmmm 
+# **m e n**
+### i door unhinged door hinge chair blender stone ruler
+i door unhinged door hinge chair blender stone ruleri door unhinged door hinge chair blender stone ruleri door unhinged door hinge chair blender stone ruleri door unhinged door hinge chair blender stone ruleri door unhinged door hinge chair blender stone ruleri door unhinged door hinge chair blender stone ruleri door unhinged door hinge chair blender stone ruleri door unhinged door hinge chair blender stone ruleri door unhinged door hinge chair blender stone ruleri door unhinged door hinge chair blender stone ruleri door unhinged door hinge chair blender stone ruleri door unhinged door hinge chair blender stone ruleri door unhinged door hinge chair blender stone ruleri door unhinged door hinge chair blender stone ruleri door unhinged door hinge chair blender stone ruleri door unhinged door hinge chair blender stone ruleri door unhinged door hinge chair blender stone ruleri door unhinged door hinge chair blender stone ruleri door unhinged door hinge chair blender stone ruleri door unhinged door hinge chair blender stone ruleri door unhinged door hinge chair blender stone ruler
